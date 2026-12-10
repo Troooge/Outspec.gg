@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Troooge/Outspec.gg/releases/latest"><b>Download</b></a>
+  <a href="https://github.com/Troooge/Outspec.gg/releases/latest/download/Outspec-Setup.exe"><b>Download</b></a>
   &nbsp;·&nbsp;
   <a href="https://outspec.gg"><b>Website</b></a>
   &nbsp;·&nbsp;
@@ -31,7 +31,7 @@ Outspec never clicks, picks or buys for you. It reads the screen and the League 
 
 ## Download
 
-**[Download the latest version](https://github.com/Troooge/Outspec.gg/releases/latest)** (public beta). Run `Outspec-Setup-<version>.exe`; after that it updates itself.
+**[Download the latest version](https://github.com/Troooge/Outspec.gg/releases/latest/download/Outspec-Setup.exe)** (public beta). Run `Outspec-Setup.exe`; after that it updates itself. Release notes and older versions: [Releases](https://github.com/Troooge/Outspec.gg/releases).
 
 You'll need 64-bit Windows 10 or 11, and League in Borderless or Windowed mode for the overlay.
 
