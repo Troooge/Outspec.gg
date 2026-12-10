@@ -31,7 +31,7 @@ Outspec never clicks, picks or buys for you. It reads the screen and the League 
 
 ## Download
 
-**[Download the latest version](https://github.com/Troooge/Outspec.gg/releases/latest/download/Outspec-Setup.exe)** (public beta). Run `Outspec-Setup.exe`; after that it updates itself. Release notes and older versions: [Releases](https://github.com/Troooge/Outspec.gg/releases).
+**[Download the latest version](https://github.com/Troooge/Outspec.gg/releases/latest/download/Outspec-Setup.exe)** (public beta). Run `Outspec-Setup.exe`; after that it updates itself. Release notes: [Releases](https://github.com/Troooge/Outspec.gg/releases).
 
 You'll need 64-bit Windows 10 or 11, and League in Borderless or Windowed mode for the overlay.
 
@@ -39,7 +39,7 @@ You'll need 64-bit Windows 10 or 11, and League in Borderless or Windowed mode f
 
 The Discord is the best place: `#report-a-bug` for bugs and `#feature-requests` for ideas. We keep your post updated as we work on it and ping you when the fix ships. You can also open an issue here.
 
-For bugs, paste the output of **Settings → Copy diagnostics** from the app. It tells us your version and setup.
+In the app, use **Help → Report a bug** or **Help → Request a feature**. For a report on Discord or GitHub, **Help → Copy diagnostics** includes your version and display setup.
 
 ## Privacy & License
 
