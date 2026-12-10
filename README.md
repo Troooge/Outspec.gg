@@ -1,11 +1,13 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="Outspec — Out-spec your opponents." src="assets/banner-light.png" width="640">
+    <img alt="Outspec: Out-spec your opponents." src="assets/banner-light.png" width="640">
   </picture>
 </p>
 
 <p align="center">
+  <a href="https://github.com/Troooge/Outspec.gg/releases/latest"><b>Download</b></a>
+  &nbsp;·&nbsp;
   <a href="https://outspec.gg"><b>Website</b></a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/ugwaArqYuA"><b>Discord</b></a>
@@ -15,24 +17,29 @@
   <a href="https://github.com/Troooge/Outspec.gg/issues/new?template=feature_request.yml"><b>Suggest a feature</b></a>
 </p>
 
-Outspec reads your League of Legends Arena game as you play. It grades every augment offer for the champion you're on, and plans your build around what you already have. Everything comes from top players' games on the current patch.
+Outspec grades every augment, prismatic and item offer in League of Legends Arena for your champion and the build you're already on, right when you have to pick. The grades come from how top players build on the current patch, checked against what your champion's kit can actually use.
 
 ## What it does
 
-- **Augment grades.** Every offer is graded for your champion and the build you're on, not a one-size-fits-all tier list.
-- **Build planning.** Your item path updates as you buy, so the advice follows what you actually have.
-- **Champ select rankings.** See which champions fit your lobby before you lock in.
-- **Match history.** Look back at your runs and the picks you made, if you choose to turn it on.
+- **Augment and prismatic grades.** Every card on screen gets a letter from S+ to D, with **TOP** on the best fit for your build. Rerolls get graded again.
+- **Build planning.** Your next buy and item path update as you shop, so the advice follows what you actually own.
+- **Lobby read.** Hold Tab to see which teams bring healing, shields or hard crowd control before you buy.
+- **Champion select.** See which picks fit your team and which champions you still need for Arena God.
+- **Match history.** Your past runs, augments and placements, read from the League client on your PC.
+
+Outspec never clicks, picks or buys for you. It reads the screen and the League client; every choice is yours. No Riot API key or Outspec account needed.
 
 ## Download
 
-Public download is coming soon on [outspec.gg](https://outspec.gg/download/). [Join the Discord](https://discord.gg/ugwaArqYuA) to be notified when it launches.
+**[Download the latest version](https://github.com/Troooge/Outspec.gg/releases/latest)** (public beta). Run `Outspec-Setup-<version>.exe`; after that it updates itself.
+
+You'll need 64-bit Windows 10 or 11, and League in Borderless or Windowed mode for the overlay.
 
 ## Found a bug? Got an idea?
 
-The best place is the [Discord](https://discord.gg/ugwaArqYuA): post bugs in `#report-a-bug` and ideas in `#feature-requests`. We keep your post updated as we work on it, and ping you when the fix ships. You can also open an issue here.
+The Discord is the best place: `#report-a-bug` for bugs and `#feature-requests` for ideas. We keep your post updated as we work on it and ping you when the fix ships. You can also open an issue here.
 
-For bugs, please paste the output of **Settings → Copy diagnostics** from the app. It tells us your version and setup.
+For bugs, paste the output of **Settings → Copy diagnostics** from the app. It tells us your version and setup.
 
 ## Privacy & License
 
